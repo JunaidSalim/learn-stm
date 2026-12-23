@@ -1,8 +1,6 @@
 add_executable(gpio-io
     Core/Src/main.cpp
     Core/Src/stm32f1xx_it.cpp
-    Core/Src/syscalls.c
-    Core/Src/sysmem.c
     startup_stm32f103xb.s)
 
 target_include_directories(gpio-io PRIVATE Core/Inc)
